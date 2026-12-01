@@ -1,0 +1,7 @@
+# Tested with Python 3.13 on macOS (CPU). torch is the only heavy dependency.
+torch>=2.5
+mlflow>=3.0
+matplotlib>=3.8
+# to run the notebooks
+ipykernel
+nbconvert
